@@ -9,9 +9,7 @@ mkdirSync(DIST_DIR, { recursive: true });
 console.log('[1/2] Bundling TypeScript with esbuild...');
 await esbuild.build({
   entryPoints: [
-    'src/popup/main.ts',
-    'src/content/export-md.ts',
-    'src/content/clean-print.ts',
+    'src/index.ts'
   ],
   bundle: true,
   format: 'iife',
