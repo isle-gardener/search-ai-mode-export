@@ -18,5 +18,3 @@ dist/
 # Operating system & editor
 .DS_Store
 .vscode/*
-!.vscode/settings.json
-!.vscode/extensions.json
