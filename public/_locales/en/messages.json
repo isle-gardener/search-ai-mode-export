@@ -1,0 +1,38 @@
+{
+  "extName": {
+    "message": "Google Search AI Mode Exporter"
+  },
+  "extDesc": {
+    "message": "Export Google Search AI Mode conversations to Markdown or plain text, and hide floating elements when printing."
+  },
+  "popupTitle": {
+    "message": "Google Search AI Mode Exporter"
+  },
+  "tooltipMd": {
+    "message": "Without images"
+  },
+  "tooltipMdImages": {
+    "message": "Include images"
+  },
+  "tooltipTxt": {
+    "message": "Plain text (strip formatting)"
+  },
+  "btnExport": {
+    "message": "Export"
+  },
+  "btnPrint": {
+    "message": "Print"
+  },
+  "tooltipExport": {
+    "message": "Export as Markdown / plain text file"
+  },
+  "tooltipPrint": {
+    "message": "Hide floating dialogs when printing"
+  },
+  "errNotGoogleSearch": {
+    "message": "Please open a Google Search AI Mode page first"
+  },
+  "errRestrictedPage": {
+    "message": "Not supported on browser system pages"
+  }
+}

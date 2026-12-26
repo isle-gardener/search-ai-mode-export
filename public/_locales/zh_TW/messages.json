@@ -1,0 +1,38 @@
+{
+  "extName": {
+    "message": "Google 搜尋 AI 模式：對話匯出小工具"
+  },
+  "extDesc": {
+    "message": "匯出 Google 搜尋 AI 模式對話為 Markdown 或純文字文件，並支援列印時自動隱藏懸浮對話框。"
+  },
+  "popupTitle": {
+    "message": "Google 搜尋 AI 模式：對話匯出小工具"
+  },
+  "tooltipMd": {
+    "message": "不含圖片"
+  },
+  "tooltipMdImages": {
+    "message": "保留圖片"
+  },
+  "tooltipTxt": {
+    "message": "移除格式標記"
+  },
+    "btnExport": {
+    "message": "匯出"
+  },
+  "btnPrint": {
+    "message": "列印"
+  },
+  "tooltipExport": {
+    "message": "匯出為 Markdown / 純文字文件"
+  },
+  "tooltipPrint": {
+    "message": "列印時，隱藏懸浮對話框"
+  },
+  "errNotGoogleSearch": {
+    "message": "請先開啟 Google 搜尋 AI 模式頁面再使用"
+  },
+  "errRestrictedPage": {
+    "message": "瀏覽器系統頁面不支援此操作"
+  }
+}
