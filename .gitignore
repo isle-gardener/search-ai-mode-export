@@ -1,0 +1,22 @@
+# Dependencies and package managers
+node_modules/
+.pnpm-store/
+
+# TypeScript build output
+dist/
+*.tsbuildinfo
+
+# Local environment variables and private keys
+.env
+.env.*
+!.env.example
+*.pem
+
+# Logs
+*.log
+
+# Operating system & editor
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json

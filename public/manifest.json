@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Chrome Ext Seed",
+  "version": "1.0.0",
+  "description": "A minimal, secure Manifest V3 Chrome extension template.",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_title": "Chrome Ext Seed"
+  }
+}
