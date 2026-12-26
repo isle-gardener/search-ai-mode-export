@@ -1,5 +1,5 @@
 {
-  "name": "search-ai-mode-exporter",
+  "name": "search-ai-mode-export",
   "version": "1.0.0",
   "description": "A Manifest V3 Chrome extension to export Google Search AI Mode conversations to Markdown/plain text and print cleanly without floating overlays.",
   "private": true,
