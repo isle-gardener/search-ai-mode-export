@@ -3,7 +3,7 @@
     "message": "Google 搜尋 AI 模式：對話匯出小工具"
   },
   "extDesc": {
-    "message": "匯出 Google 搜尋 AI 模式對話為 Markdown 或純文字文件，並支援列印時自動隱藏懸浮對話框。"
+    "message": "列印 AI 對話，不再被輸入框擋住，也能存成文字或 Markdown。"
   },
   "popupTitle": {
     "message": "Google 搜尋 AI 模式：對話匯出小工具"
