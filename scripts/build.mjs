@@ -1,21 +1,25 @@
-import { execFileSync } from 'node:child_process';
+import * as esbuild from 'esbuild';
 import { cpSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 
 const DIST_DIR = 'dist';
 
-// 清理並重建輸出目錄
 rmSync(DIST_DIR, { recursive: true, force: true });
 mkdirSync(DIST_DIR, { recursive: true });
 
-// 編譯 src/ 內的 TypeScript 程式碼至 dist/
-console.log('[1/2] Compiling TypeScript...');
-execFileSync(
-  'pnpm',
-  ['exec', 'tsc', '-p', 'tsconfig.build.json'],
-  { stdio: 'inherit' }
-);
+console.log('[1/2] Bundling TypeScript with esbuild...');
+await esbuild.build({
+  entryPoints: [
+    'src/popup/main.ts',
+    'src/content/export-md.ts',
+    'src/content/clean-print.ts',
+  ],
+  bundle: true,
+  format: 'iife',
+  target: 'chrome120',
+  outdir: DIST_DIR,
+  outbase: 'src',
+});
 
-// 複製 src/ 與 public/ 內的靜態資源至 dist/
 console.log('[2/2] Copying static assets...');
 if (existsSync('public')) {
   cpSync('public', DIST_DIR, { recursive: true });
@@ -23,8 +27,7 @@ if (existsSync('public')) {
 
 cpSync('src', DIST_DIR, {
   recursive: true,
-  filter: (source) => !source.endsWith('.ts')
+  filter: (source) => !source.endsWith('.ts'),
 });
 
-// 建置完成通知
-console.log('✓ Build complete! Output is ready in dist/');
+console.log('✓ Build complete. Output is ready in dist/');
