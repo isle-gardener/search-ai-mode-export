@@ -1,10 +1,26 @@
 {
   "manifest_version": 3,
-  "name": "Chrome Ext Seed",
+  "name": "__MSG_extName__",
   "version": "1.0.0",
-  "description": "A minimal, secure Manifest V3 Chrome extension template.",
-  "permissions": ["activeTab"],
+  "description": "__MSG_extDesc__",
+  "default_locale": "en",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
   "action": {
-    "default_title": "Chrome Ext Seed"
+    "default_popup": "popup/index.html",
+    "default_title": "__MSG_extName__",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
   }
 }
