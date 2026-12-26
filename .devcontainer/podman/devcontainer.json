@@ -1,5 +1,5 @@
 {
-  "name": "chrome-ext-seed",
+  "name": "search-ai-mode-export",
   "build": {
     "dockerfile": "../Dockerfile", "context": ".."
   },
