@@ -4,8 +4,8 @@
 
 A **Chrome Extension** built on Manifest V3 that automatically hides floating input boxes and sticky headers when **printing to PDF** in Google Search AI Mode, or exports conversations to Markdown and plain text in one click.
 
-[![CI](https://github.com/isle-gardener/lit-agent-guardrails/actions/workflows/ci.yml/badge.svg)](https://github.com/isle-gardener/lit-agent-guardrails/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/isle-gardener/lit-agent-guardrails/actions/workflows/codeql.yml/badge.svg)](https://github.com/isle-gardener/lit-agent-guardrails/actions/workflows/codeql.yml)
+[![CI](https://github.com/isle-gardener/search-ai-mode-export/actions/workflows/ci.yml/badge.svg)](https://github.com/isle-gardener/search-ai-mode-export/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/isle-gardener/search-ai-mode-export/actions/workflows/codeql.yml/badge.svg)](https://github.com/isle-gardener/search-ai-mode-export/actions/workflows/codeql.yml)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/google-search-ai-mode-exp/nppllklepfjjpmfceljlcjcbcobfgkdf)
 
 ## Why This Exists

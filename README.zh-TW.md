@@ -4,8 +4,8 @@
 
 這是一個基於 Manifest V3 建置的 **Chrome 擴充套件**，讓你在 Google 搜尋 AI 模式中 **列印成 PDF** 時自動隱藏懸浮輸入框與固定列，並可一鍵將對話匯出為 Markdown 或純文字文件。
 
-[![CI](https://github.com/isle-gardener/lit-agent-guardrails/actions/workflows/ci.yml/badge.svg)](https://github.com/isle-gardener/lit-agent-guardrails/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/isle-gardener/lit-agent-guardrails/actions/workflows/codeql.yml/badge.svg)](https://github.com/isle-gardener/lit-agent-guardrails/actions/workflows/codeql.yml)
+[![CI](https://github.com/isle-gardener/search-ai-mode-export/actions/workflows/ci.yml/badge.svg)](https://github.com/isle-gardener/search-ai-mode-export/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/isle-gardener/search-ai-mode-export/actions/workflows/codeql.yml/badge.svg)](https://github.com/isle-gardener/search-ai-mode-export/actions/workflows/codeql.yml)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/google-search-ai-mode-exp/nppllklepfjjpmfceljlcjcbcobfgkdf)
 
 
